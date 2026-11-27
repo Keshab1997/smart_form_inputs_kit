@@ -1,0 +1,23 @@
+name: smart_form_inputs_kit
+description: >-
+  Bangla-digit-safe (০-৯ & 0-9) currency/number parser and TextInputFormatter,
+  India/Bangladesh phone, email & UPI validators, and quick-chip Material 3
+  form fields for Flutter (EN/Bangla).
+version: 0.1.0
+repository: https://github.com/Keshab1997/smart_form_inputs_kit
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
